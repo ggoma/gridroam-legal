@@ -9,6 +9,7 @@
   main { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
   h1 { font-size: 1.6rem; margin-bottom: 0.2rem; }
   h2 { font-size: 1.15rem; margin-top: 2rem; border-bottom: 1px solid #ddd; padding-bottom: 0.3rem; }
+  h3 { font-size: 1rem; margin-top: 1.4rem; }
   table { border-collapse: collapse; width: 100%; font-size: 0.95rem; }
   th, td { border: 1px solid #ddd; padding: 8px; text-align: left; vertical-align: top; }
   th { background: #f0efe9; }
@@ -23,41 +24,81 @@
 
 <section id="en" lang="en">
 <h1>GRIDROAM Privacy Policy</h1>
-<p class="meta">Effective date: November 30, 2026</p>
+<p class="meta">Effective date: December 11, 2026 (previous version: November 30, 2026)</p>
 
-<p>This policy explains what information the mobile game GRIDROAM ("the Game") handles, why, and what choices you have. The Game is developed and operated by an individual developer ("we").</p>
+<p>This policy explains what information the mobile game GRIDROAM ("the Game") handles, why, how long it is kept, and what choices you have. The Game is developed and operated by an individual developer ("we").</p>
 
 <h2>1. Summary</h2>
 <ul>
-  <li>The Game does not require an account and does not ask for your name, email, phone number, or location.</li>
-  <li>Your game progress is stored only on your device.</li>
-  <li>Only if you agree in the in-game consent prompt, gameplay statistics are sent to our analytics provider, GameAnalytics. You can turn this off at any time in Settings.</li>
-  <li>The Game does not show advertising that tracks you and does not sell your information.</li>
+  <li>You can play without an account. Signing in with Google or Apple is optional and unlocks cloud save, online matches, and purchases tied to your account.</li>
+  <li>When you sign in, we do <b>not</b> receive your name, email address, or profile photo — only an anonymous account number.</li>
+  <li>Gameplay statistics are sent to our analytics provider only if you agree. You can change this at any time in Settings.</li>
+  <li>The Game shows optional rewarded ads through Google AdMob. Ads are personalized only where you allow it.</li>
+  <li>We do not sell your information. You can delete your account in the Game at any time.</li>
 </ul>
 
 <h2>2. Information stored on your device</h2>
-<p>The following stays on your device and is not sent to us: game progress (campaign, daily challenge, puzzles, battle records, replays), a randomly generated player ID (not derived from any device identifier), the display name you enter, and settings (sound, tips, your analytics choice). Deleting the Game deletes this information.</p>
+<p>Game progress (campaign, daily challenge, puzzles, battle records, replays, wallet), a randomly generated player ID (not derived from any device identifier), the display name you enter, and settings (sound, tips, language, your privacy choices) are stored on your device. Unless you sign in, none of this is sent to us. Deleting the Game deletes this information.</p>
 
-<h2>3. Analytics (only with your consent)</h2>
+<h2>3. Information we handle when you sign in (optional)</h2>
+<table>
+  <tr><th>What</th><th>Why</th><th>How long</th></tr>
+  <tr><td><b>Account</b>: an account number we create, and the identifier Google or Apple gives us for your sign-in (no name, email, or photo — we request only the minimum "openid" scope)</td><td>To recognize you across devices</td><td>Until you delete your account</td></tr>
+  <tr><td><b>Cloud save</b>: a copy of the game progress listed in section 2, and when it was saved</td><td>To restore your progress on another device or after reinstalling</td><td>Until you delete your account</td></tr>
+  <tr><td><b>Purchases</b>: the store receipt or transaction ID, product, time, and the season pass you own</td><td>To confirm with Apple or Google that a purchase is genuine, grant it to your account, restore it, and prevent the same purchase being claimed twice</td><td>Your season pass ownership: until you delete your account. The order record (order ID, product, time, account number): 5 years, as required by Korean e-commerce law, and kept even after account deletion so the same purchase cannot be claimed again</td></tr>
+  <tr><td><b>Online matches</b>: your account number, the moves played, the time of each move, match settings, and the cosmetics you have equipped (desk, board theme). Friend match room codes</td><td>To run matches between players, reconnect a dropped match, and judge timeouts</td><td>Matchmaking entries: about 1 minute. Match records: 30 days after the last move, then deleted automatically</td></tr>
+  <tr><td><b>Server logs</b>: request time, result, and technical errors (may include your account number)</td><td>Security and fixing problems</td><td>14 days</td></tr>
+</table>
+<p>Your opponent in an online match sees your moves and equipped cosmetics, but not your account number, display name, or sign-in details.</p>
+<p>Payments themselves are processed by Apple (App Store) or Google (Google Play). We never receive your card or bank details.</p>
+
+<h2>4. Advertising</h2>
+<p>The Game offers optional rewarded ads (you choose to watch an ad for an in-game reward). Ads are served by <b>Google AdMob</b> (<a href="https://policies.google.com/technologies/ads">how Google uses information from apps</a>). To show and measure ads, Google may collect the device's advertising identifier, IP address, device and app information, and ad interactions.</p>
+<ul>
+  <li>In the EEA, the UK, Switzerland, and other regions where it is required, a consent form from Google is shown first. You can change your choice at any time in <b>Settings › System › Privacy Choices</b>.</li>
+  <li>On iOS, your advertising identifier (IDFA) is used only if you allow tracking when iOS asks. If you don't, ads are still shown but are not personalized using that identifier.</li>
+  <li>On Android, you can reset or delete your advertising ID in your device settings.</li>
+</ul>
+
+<h2>5. Analytics (only with your consent)</h2>
 <table>
   <tr><th>What</th><th>Why</th><th>Who receives it</th></tr>
-  <tr><td>Gameplay events (e.g. stage start/finish, results, feature use), session length, error reports, and technical data collected by the analytics SDK (such as device model, operating system, app version, a device or install identifier, approximate country derived from IP address)</td><td>To understand how the Game is played, balance difficulty, and fix crashes</td><td>GameAnalytics (<a href="https://gameanalytics.com/privacy">privacy policy</a>), which processes the data on our behalf and may store it on servers outside your country</td></tr>
+  <tr><td>Gameplay events (e.g. stage start/finish, results, feature use, ads watched, purchases), session length, error reports, and technical data collected by the analytics SDK (such as device model, operating system, app version, a device or install identifier, approximate country derived from IP address)</td><td>To understand how the Game is played, balance difficulty, and fix crashes</td><td>GameAnalytics (<a href="https://gameanalytics.com/privacy">privacy policy</a>), which processes the data on our behalf</td></tr>
 </table>
-<p>Nothing is sent before you agree. You can withdraw consent at any time in the Game's Settings; sending stops immediately. Data already sent is kept according to GameAnalytics' retention policy. To request deletion of data already sent, contact us (section 8).</p>
+<p>Nothing is sent before you agree. You can withdraw consent at any time in <b>Settings › System</b>; sending stops immediately. Data already sent is kept according to GameAnalytics' retention policy. To request deletion of data already sent, contact us (section 12).</p>
 
-<h2>4. Notifications</h2>
-<p>On Android, the Game may ask permission to show local reminders (for example, that a new daily challenge is available). These are scheduled on your device; no notification data is sent to us. You can turn them off in your device settings.</p>
+<h2>6. Notifications</h2>
+<p>The Game may ask permission to show local reminders (for example, that a new daily challenge is available). They are scheduled on your device; no notification data is sent to us. You can turn them off in your device settings.</p>
 
-<h2>5. Sharing</h2>
+<h2>7. Sharing</h2>
 <p>When you tap Share, the Game opens your device's share sheet with a result text. What happens next is controlled by the app you choose.</p>
 
-<h2>6. Children</h2>
-<p>The Game is not directed at children under 13 and we do not knowingly collect personal information from them. Analytics is sent only with consent.</p>
+<h2>8. Service providers and international transfers</h2>
+<p>We do not sell or give your information to third parties. We use these providers to run the Game:</p>
+<table>
+  <tr><th>Provider</th><th>What they do</th><th>Location</th></tr>
+  <tr><td>Amazon Web Services</td><td>Hosts our servers (account, cloud save, purchases, online matches)</td><td>Republic of Korea (Seoul region)</td></tr>
+  <tr><td>Google</td><td>Google sign-in, AdMob ads and consent form, Google Play purchases</td><td>United States and other countries</td></tr>
+  <tr><td>Apple</td><td>Sign in with Apple, App Store purchases</td><td>United States and other countries</td></tr>
+  <tr><td>GameAnalytics (only with consent)</td><td>Gameplay analytics</td><td>European Union and other countries</td></tr>
+</table>
+<p>Information is sent over encrypted connections when you use the related feature.</p>
 
-<h2>7. Changes</h2>
-<p>If we add features that handle more information (for example, account sign-in, cloud save, or in-app purchases), we will update this policy before they go live and show the new effective date above.</p>
+<h2>9. Deleting your account and your rights</h2>
+<ul>
+  <li>Delete your account in <b>Settings › Account › Delete Account</b>. We immediately delete your account, cloud save, and season pass ownership from our servers, and the progress on that device. If you signed in with Apple on iOS, we also revoke the Game's access to your Apple ID. Server backups are overwritten within 35 days.</li>
+  <li><b>Purchases tied to a deleted account cannot be restored.</b> The order record in section 3 is kept only to prevent reuse and for legal obligations.</li>
+  <li>You can ask us to access, correct, delete, or stop processing your information by contacting us (section 12). We will respond without undue delay.</li>
+</ul>
 
-<h2>8. Contact</h2>
+<h2>10. Security</h2>
+<p>All communication with our servers is encrypted (HTTPS/WSS). Access to stored data is limited to the operator, and sign-in uses Google or Apple so we never store passwords.</p>
+
+<h2>11. Children</h2>
+<p>The Game is not directed at children under 14 and we do not knowingly collect personal information from them. If you believe a child has given us information, contact us and we will delete it.</p>
+
+<h2>12. Changes and contact</h2>
+<p>If this policy changes, we will update it here and change the effective date above. Important changes will also be announced in the Game.</p>
 <p>Privacy questions or requests: <a href="mailto:gridroam.help@gmail.com">gridroam.help@gmail.com</a></p>
 </section>
 
@@ -65,41 +106,81 @@
 
 <section id="ko" lang="ko">
 <h1>그리드롬 개인정보처리방침</h1>
-<p class="meta">시행일: 2026년 11월 30일</p>
+<p class="meta">시행일: 2026년 12월 11일 (이전 방침: 2026년 11월 30일)</p>
 
-<p>이 방침은 모바일 게임 그리드롬(GRIDROAM, 이하 "게임")이 어떤 정보를 왜 처리하는지, 이용자가 무엇을 선택할 수 있는지 설명합니다. 게임은 개인 개발자(이하 "운영자")가 개발하고 운영합니다.</p>
+<p>이 방침은 모바일 게임 그리드롬(GRIDROAM, 이하 "게임")이 어떤 정보를 왜 처리하는지, 얼마나 보관하는지, 이용자가 무엇을 선택할 수 있는지 설명합니다. 게임은 개인 개발자(이하 "운영자")가 개발하고 운영합니다.</p>
 
 <h2>1. 요약</h2>
 <ul>
-  <li>게임은 회원 가입이 없으며 이름 · 이메일 · 전화번호 · 위치를 묻지 않습니다.</li>
-  <li>게임 진행은 이용자의 기기에만 저장됩니다.</li>
-  <li>게임 안의 동의 창에서 동의한 경우에만 플레이 통계가 분석 서비스 GameAnalytics로 전송됩니다. 설정에서 언제든지 끌 수 있습니다.</li>
-  <li>이용자를 추적하는 광고를 보여 주지 않으며 정보를 판매하지 않습니다.</li>
+  <li>계정 없이도 플레이할 수 있습니다. 구글 · 애플 로그인은 선택이며, 로그인하면 클라우드 저장 · 온라인 대전 · 계정에 연결된 구매를 쓸 수 있습니다.</li>
+  <li>로그인해도 이름 · 이메일 · 프로필 사진은 받지 <b>않습니다</b>. 익명의 계정 번호만 받습니다.</li>
+  <li>플레이 통계는 동의한 경우에만 분석 서비스로 전송됩니다. 설정에서 언제든 바꿀 수 있습니다.</li>
+  <li>게임은 Google AdMob을 통해 보고 싶을 때만 보는 보상형 광고를 보여 줍니다. 맞춤형 광고는 허용한 경우에만 표시됩니다.</li>
+  <li>정보를 판매하지 않습니다. 게임 안에서 언제든 계정을 삭제할 수 있습니다.</li>
 </ul>
 
-<h2>2. 기기에만 저장되는 정보</h2>
-<p>게임 진행(원정 · 오늘의 도전 · 퍼즐 · 전투 기록 · 리플레이), 무작위로 만든 플레이어 ID(기기 식별자에서 만들지 않음), 이용자가 입력한 표시 이름, 설정(소리 · 안내 · 분석 동의 여부)은 기기에만 저장되며 운영자에게 전송되지 않습니다. 게임을 삭제하면 함께 삭제됩니다.</p>
+<h2>2. 기기에 저장되는 정보</h2>
+<p>게임 진행(원정 · 오늘의 도전 · 퍼즐 · 전투 기록 · 리플레이 · 지갑), 무작위로 만든 플레이어 ID(기기 식별자에서 만들지 않음), 이용자가 입력한 표시 이름, 설정(소리 · 안내 · 언어 · 개인정보 선택)은 기기에 저장됩니다. 로그인하지 않으면 이 정보는 운영자에게 전송되지 않습니다. 게임을 삭제하면 함께 삭제됩니다.</p>
 
-<h2>3. 분석 정보 (동의한 경우에만)</h2>
+<h2>3. 로그인했을 때 처리하는 정보 (선택)</h2>
+<table>
+  <tr><th>항목</th><th>목적</th><th>보유 기간</th></tr>
+  <tr><td><b>계정</b>: 운영자가 만드는 계정 번호, 구글 · 애플이 로그인에 대해 주는 식별자 (이름 · 이메일 · 사진 없음 — 최소 범위 "openid"만 요청합니다)</td><td>여러 기기에서 같은 이용자를 알아보기 위해</td><td>계정을 삭제할 때까지</td></tr>
+  <tr><td><b>클라우드 저장</b>: 2번의 게임 진행 사본과 저장 시각</td><td>다른 기기나 재설치 뒤 진행을 되찾기 위해</td><td>계정을 삭제할 때까지</td></tr>
+  <tr><td><b>구매</b>: 스토어 영수증 또는 거래 번호, 상품, 시각, 보유한 시즌패스</td><td>애플 · 구글에 구매가 진짜인지 확인하고 계정에 지급 · 복원하며, 같은 구매가 두 번 지급되지 않도록 하기 위해</td><td>시즌패스 보유: 계정을 삭제할 때까지. 주문 기록(주문 번호 · 상품 · 시각 · 계정 번호): 「전자상거래 등에서의 소비자보호에 관한 법률」에 따라 5년 — 같은 구매를 다시 받지 못하도록 계정을 삭제한 뒤에도 보관합니다</td></tr>
+  <tr><td><b>온라인 대전</b>: 계정 번호, 둔 수와 각 수의 시각, 대전 설정, 장착한 치장(대전 책상 · 체스판 테마), 친구 대전 방 코드</td><td>대전을 진행하고, 끊긴 대전에 다시 연결하고, 시간 초과를 판정하기 위해</td><td>상대 찾기 대기 정보: 약 1분. 대전 기록: 마지막 수로부터 30일 뒤 자동 삭제</td></tr>
+  <tr><td><b>서버 기록</b>: 요청 시각 · 결과 · 기술 오류 (계정 번호가 포함될 수 있음)</td><td>보안과 오류 수정을 위해</td><td>14일</td></tr>
+</table>
+<p>온라인 대전 상대에게는 둔 수와 장착한 치장만 보이며, 계정 번호 · 표시 이름 · 로그인 정보는 보이지 않습니다.</p>
+<p>결제는 애플(App Store) 또는 구글(Google Play)이 처리합니다. 운영자는 카드 · 계좌 정보를 받지 않습니다.</p>
+
+<h2>4. 광고</h2>
+<p>게임은 이용자가 원할 때 광고를 보고 게임 안 보상을 받는 보상형 광고를 제공합니다. 광고는 <b>Google AdMob</b>이 제공합니다(<a href="https://policies.google.com/technologies/ads?hl=ko">Google이 앱의 정보를 사용하는 방식</a>). 광고를 보여 주고 측정하기 위해 Google은 기기의 광고 식별자 · IP 주소 · 기기와 앱 정보 · 광고 반응을 수집할 수 있습니다.</p>
+<ul>
+  <li>유럽 경제 지역 · 영국 · 스위스 등 법이 요구하는 지역에서는 먼저 Google의 동의 창이 뜹니다. 선택은 <b>설정 › 시스템 › 개인정보 선택 변경</b>에서 언제든 바꿀 수 있습니다.</li>
+  <li>iOS에서는 iOS가 묻는 추적 허용에 동의한 경우에만 광고 식별자(IDFA)를 사용합니다. 허용하지 않아도 광고는 나오지만 그 식별자로 맞춤화하지 않습니다.</li>
+  <li>안드로이드에서는 기기 설정에서 광고 ID를 재설정하거나 삭제할 수 있습니다.</li>
+</ul>
+
+<h2>5. 분석 정보 (동의한 경우에만)</h2>
 <table>
   <tr><th>항목</th><th>목적</th><th>받는 곳 · 보유 기간</th></tr>
-  <tr><td>플레이 이벤트(판 시작 · 종료 · 결과 · 기능 사용 등), 세션 길이, 오류 보고, 분석 SDK가 수집하는 기술 정보(기기 모델 · 운영체제 · 앱 버전 · 기기 또는 설치 식별자 · IP 주소로 추정한 국가 등)</td><td>게임 이용 방식 파악, 난이도 조정, 오류 수정</td><td>GameAnalytics(<a href="https://gameanalytics.com/privacy">개인정보 처리방침</a>) — 운영자를 대신해 처리하며 국외 서버에 저장될 수 있습니다. 보유 기간은 GameAnalytics의 보관 정책을 따릅니다.</td></tr>
+  <tr><td>플레이 이벤트(판 시작 · 종료 · 결과 · 기능 사용 · 광고 시청 · 구매 등), 세션 길이, 오류 보고, 분석 SDK가 수집하는 기술 정보(기기 모델 · 운영체제 · 앱 버전 · 기기 또는 설치 식별자 · IP 주소로 추정한 국가 등)</td><td>게임 이용 방식 파악, 난이도 조정, 오류 수정</td><td>GameAnalytics(<a href="https://gameanalytics.com/privacy">개인정보 처리방침</a>) — 운영자를 대신해 처리합니다. 보유 기간은 GameAnalytics의 보관 정책을 따릅니다.</td></tr>
 </table>
-<p>동의하기 전에는 아무것도 전송하지 않습니다. 게임 설정에서 언제든 동의를 철회할 수 있고, 철회하면 즉시 전송이 멈춥니다. 이미 전송된 정보의 삭제를 원하면 아래 8번의 연락처로 요청해 주세요.</p>
+<p>동의하기 전에는 아무것도 전송하지 않습니다. <b>설정 › 시스템</b>에서 언제든 동의를 철회할 수 있고, 철회하면 즉시 전송이 멈춥니다. 이미 전송된 정보의 삭제를 원하면 12번의 연락처로 요청해 주세요.</p>
 
-<h2>4. 알림</h2>
-<p>안드로이드에서는 새 오늘의 도전 같은 안내를 위해 로컬 알림 권한을 요청할 수 있습니다. 알림은 기기 안에서 예약되며 알림 정보는 운영자에게 전송되지 않습니다. 기기 설정에서 끌 수 있습니다.</p>
+<h2>6. 알림</h2>
+<p>새 오늘의 도전 같은 안내를 위해 로컬 알림 권한을 요청할 수 있습니다. 알림은 기기 안에서 예약되며 알림 정보는 운영자에게 전송되지 않습니다. 기기 설정에서 끌 수 있습니다.</p>
 
-<h2>5. 공유</h2>
+<h2>7. 공유</h2>
 <p>[공유]를 누르면 결과 문구와 함께 기기의 공유 창이 열립니다. 그 뒤는 이용자가 고른 앱의 정책을 따릅니다.</p>
 
-<h2>6. 아동</h2>
-<p>게임은 만 14세 미만 아동을 대상으로 하지 않으며, 아동의 개인정보를 알면서 수집하지 않습니다. 분석 정보는 동의한 경우에만 전송됩니다.</p>
+<h2>8. 개인정보 처리 위탁 · 국외 이전</h2>
+<p>운영자는 이용자의 정보를 판매하거나 제3자에게 제공하지 않습니다. 게임 운영을 위해 아래 업체에 처리를 맡깁니다.</p>
+<table>
+  <tr><th>받는 곳</th><th>맡기는 일</th><th>위치</th></tr>
+  <tr><td>Amazon Web Services</td><td>서버 운영(계정 · 클라우드 저장 · 구매 · 온라인 대전)</td><td>대한민국(서울 리전)</td></tr>
+  <tr><td>Google</td><td>구글 로그인, AdMob 광고와 동의 창, Google Play 결제</td><td>미국 등</td></tr>
+  <tr><td>Apple</td><td>애플로 로그인, App Store 결제</td><td>미국 등</td></tr>
+  <tr><td>GameAnalytics (동의한 경우에만)</td><td>플레이 분석</td><td>유럽 연합 등</td></tr>
+</table>
+<p>국외 이전은 이용자가 해당 기능을 쓸 때 암호화된 통신으로 이루어지며, 보유 기간은 위 3 · 4 · 5번과 각 업체의 정책을 따릅니다. 국외 이전을 원하지 않으면 로그인 · 광고 시청 · 분석 동의를 하지 않거나 철회할 수 있습니다(해당 기능은 쓸 수 없게 됩니다).</p>
 
-<h2>7. 방침의 변경</h2>
-<p>로그인 · 클라우드 저장 · 인앱 결제처럼 더 많은 정보를 다루는 기능을 추가할 때는 그 기능을 열기 전에 이 방침을 고치고 위의 시행일을 바꿉니다.</p>
+<h2>9. 계정 삭제 · 파기 · 이용자의 권리</h2>
+<ul>
+  <li><b>설정 › 계정 › 계정 삭제</b>에서 계정을 삭제할 수 있습니다. 서버의 계정 · 클라우드 저장 · 시즌패스 보유 정보와 그 기기의 진행을 즉시 삭제합니다. iOS에서 애플로 로그인한 계정은 애플 ID에 대한 게임의 접근 권한도 철회합니다. 서버 백업은 35일 안에 덮어써집니다.</li>
+  <li><b>삭제한 계정에 연결된 구매는 복원할 수 없습니다.</b> 3번의 주문 기록은 재사용 방지와 법적 의무를 위해서만 보관하며, 보유 기간이 지나면 복구할 수 없는 방법으로 파기합니다.</li>
+  <li>이용자(만 14세 미만은 법정대리인)는 언제든 개인정보의 열람 · 정정 · 삭제 · 처리 정지를 12번의 연락처로 요청할 수 있으며, 운영자는 지체 없이 조치합니다.</li>
+</ul>
 
-<h2>8. 개인정보 보호책임자 · 문의</h2>
+<h2>10. 안전성 확보 조치</h2>
+<p>서버와의 모든 통신은 암호화됩니다(HTTPS · WSS). 저장된 정보에 대한 접근은 운영자로 제한하며, 로그인은 구글 · 애플을 이용하므로 비밀번호를 저장하지 않습니다.</p>
+
+<h2>11. 아동</h2>
+<p>게임은 만 14세 미만 아동을 대상으로 하지 않으며, 아동의 개인정보를 알면서 수집하지 않습니다. 아동의 정보가 전송되었다고 생각되면 연락해 주세요. 확인 후 삭제합니다.</p>
+
+<h2>12. 방침의 변경 · 개인정보 보호책임자 · 문의</h2>
+<p>방침을 바꾸면 이 페이지를 고치고 위의 시행일을 바꿉니다. 중요한 변경은 게임 안에서도 알립니다.</p>
 <p>개인정보 보호책임자: 그리드롬 운영자<br>연락처: <a href="mailto:gridroam.help@gmail.com">gridroam.help@gmail.com</a></p>
 <p>개인정보 침해에 대한 상담은 개인정보침해신고센터(privacy.kisa.or.kr · 국번 없이 118)에도 할 수 있습니다.</p>
 </section>
